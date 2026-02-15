@@ -1,0 +1,1175 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Motion Beats - Premium Digital Agency specializing in creative solutions, web development, and brand design">
+    <meta name="keywords" content="digital agency, web development, design, branding, creative agency">
+    <title>Motion Beats - Premium Digital Agency</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+    <!-- Custom Cursor -->
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <!-- Scroll Progress Indicator -->
+    <div class="scroll-progress"></div>
+
+    <!-- Header / Navigation -->
+    <header class="header" id="header">
+        <nav class="nav container">
+            <div class="nav-logo">
+                <div class="logo-placeholder">
+                    <img src="https://via.placeholder.com/150x50/6366f1/ffffff?text=Motion+Beats"
+                        alt="Motion Beats Logo" id="agency-logo">
+                </div>
+            </div>
+
+            <div class="nav-menu" id="nav-menu">
+                <ul class="nav-list">
+                    <li class="nav-item"><a href="#services" class="nav-link">Services</a></li>
+                    <li class="nav-item"><a href="#projects" class="nav-link">Projects</a></li>
+                    <li class="nav-item"><a href="#pricing" class="nav-link">Pricing</a></li>
+                    <li class="nav-item dropdown">
+                        <a href="#about" class="nav-link dropdown-toggle">
+                            About <i class="fas fa-chevron-down"></i>
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a href="#about">About Us</a></li>
+                            <li><a href="#team">Team Members</a></li>
+                            <li><a href="#blog">Blog</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a href="#careers" class="nav-link">Careers</a></li>
+                    <li class="nav-item"><a href="#faq" class="nav-link">FAQ</a></li>
+                </ul>
+                <a href="#contact" class="btn btn-primary nav-cta">Get Started</a>
+            </div>
+
+            <div class="nav-toggle" id="nav-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-background"></div>
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    <span class="gradient-text">Crafting Digital</span><br>
+                    Experiences That Move
+                </h1>
+                <p class="hero-subtitle">We transform ideas into stunning digital realities through innovative design
+                    and cutting-edge technology</p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary btn-lg">View Our Work</a>
+                    <a href="#contact" class="btn btn-outline btn-lg">Let's Talk</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="hero-image-placeholder">
+                    <img src="https://images.unsplash.com/photo-1551434678-e076c223a692?w=800&h=600&fit=crop"
+                        alt="Agency Team">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats" id="stats">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-project-diagram"></i>
+                    </div>
+                    <h3 class="stat-number" data-target="250">0</h3>
+                    <p class="stat-label">Projects Completed</p>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-smile"></i>
+                    </div>
+                    <h3 class="stat-number" data-target="180">0</h3>
+                    <p class="stat-label">Happy Clients</p>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-award"></i>
+                    </div>
+                    <h3 class="stat-number" data-target="45">0</h3>
+                    <p class="stat-label">Awards Won</p>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3 class="stat-number" data-target="32">0</h3>
+                    <p class="stat-label">Team Members</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Our <span class="gradient-text">Services</span></h2>
+                <p class="section-subtitle">Comprehensive digital solutions tailored to your needs</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3 class="service-title">Web Development</h3>
+                    <p class="service-description">Custom websites and web applications built with modern technologies
+                        and best practices</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Responsive Design</li>
+                        <li><i class="fas fa-check"></i> Performance Optimized</li>
+                        <li><i class="fas fa-check"></i> SEO Friendly</li>
+                    </ul>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-palette"></i>
+                    </div>
+                    <h3 class="service-title">UI/UX Design</h3>
+                    <p class="service-description">Beautiful, intuitive interfaces that users love and convert visitors
+                        into customers</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> User Research</li>
+                        <li><i class="fas fa-check"></i> Wireframing</li>
+                        <li><i class="fas fa-check"></i> Prototyping</li>
+                    </ul>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-bullhorn"></i>
+                    </div>
+                    <h3 class="service-title">Brand Identity</h3>
+                    <p class="service-description">Distinctive brand identities that make your business stand out from
+                        the competition</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Logo Design</li>
+                        <li><i class="fas fa-check"></i> Brand Guidelines</li>
+                        <li><i class="fas fa-check"></i> Marketing Materials</li>
+                    </ul>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3 class="service-title">Mobile Apps</h3>
+                    <p class="service-description">Native and cross-platform mobile applications for iOS and Android
+                        devices</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> iOS Development</li>
+                        <li><i class="fas fa-check"></i> Android Development</li>
+                        <li><i class="fas fa-check"></i> Cross-Platform</li>
+                    </ul>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-video"></i>
+                    </div>
+                    <h3 class="service-title">Motion Graphics</h3>
+                    <p class="service-description">Engaging animations and motion graphics that bring your brand story
+                        to life</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> 2D/3D Animation</li>
+                        <li><i class="fas fa-check"></i> Video Editing</li>
+                        <li><i class="fas fa-check"></i> Visual Effects</li>
+                    </ul>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3 class="service-title">Digital Marketing</h3>
+                    <p class="service-description">Strategic marketing campaigns that drive traffic, engagement, and
+                        conversions</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> SEO/SEM</li>
+                        <li><i class="fas fa-check"></i> Social Media</li>
+                        <li><i class="fas fa-check"></i> Content Strategy</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Section -->
+    <section class="process" id="process">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Our <span class="gradient-text">Process</span></h2>
+                <p class="section-subtitle">A proven workflow that delivers exceptional results</p>
+            </div>
+            <div class="process-timeline">
+                <div class="process-step">
+                    <div class="step-number">01</div>
+                    <div class="step-content">
+                        <h3 class="step-title">Discovery</h3>
+                        <p class="step-description">We dive deep into understanding your business, goals, and target
+                            audience</p>
+                    </div>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">02</div>
+                    <div class="step-content">
+                        <h3 class="step-title">Strategy</h3>
+                        <p class="step-description">Crafting a comprehensive plan aligned with your objectives and
+                            market trends</p>
+                    </div>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">03</div>
+                    <div class="step-content">
+                        <h3 class="step-title">Design</h3>
+                        <p class="step-description">Creating stunning visuals and user experiences that captivate your
+                            audience</p>
+                    </div>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">04</div>
+                    <div class="step-content">
+                        <h3 class="step-title">Development</h3>
+                        <p class="step-description">Building robust, scalable solutions with clean code and best
+                            practices</p>
+                    </div>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">05</div>
+                    <div class="step-content">
+                        <h3 class="step-title">Launch</h3>
+                        <p class="step-description">Deploying your project with thorough testing and quality assurance
+                        </p>
+                    </div>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">06</div>
+                    <div class="step-content">
+                        <h3 class="step-title">Support</h3>
+                        <p class="step-description">Ongoing maintenance and optimization to ensure continued success</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Image Showcase Section -->
+    <section class="showcase" id="showcase">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Visual <span class="gradient-text">Excellence</span></h2>
+                <p class="section-subtitle">A glimpse into our creative world</p>
+            </div>
+            <div class="showcase-grid">
+                <div class="showcase-item">
+                    <img src="https://images.unsplash.com/photo-1559028012-481c04fa702d?w=600&h=400&fit=crop"
+                        alt="Creative Work 1">
+                    <div class="showcase-overlay">
+                        <h3>Brand Design</h3>
+                    </div>
+                </div>
+                <div class="showcase-item">
+                    <img src="https://images.unsplash.com/photo-1542744094-3a31f272c490?w=600&h=400&fit=crop"
+                        alt="Creative Work 2">
+                    <div class="showcase-overlay">
+                        <h3>Web Development</h3>
+                    </div>
+                </div>
+                <div class="showcase-item">
+                    <img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?w=600&h=400&fit=crop"
+                        alt="Creative Work 3">
+                    <div class="showcase-overlay">
+                        <h3>UI/UX Design</h3>
+                    </div>
+                </div>
+                <div class="showcase-item">
+                    <img src="https://images.unsplash.com/photo-1558655146-9f40138edfeb?w=600&h=400&fit=crop"
+                        alt="Creative Work 4">
+                    <div class="showcase-overlay">
+                        <h3>Motion Graphics</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects" id="projects">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Featured <span class="gradient-text">Projects</span></h2>
+                <p class="section-subtitle">Showcasing our best work and success stories</p>
+            </div>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&h=400&fit=crop"
+                            alt="Project 1">
+                        <div class="project-overlay">
+                            <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3 class="project-title">E-Commerce Platform</h3>
+                        <p class="project-category">Web Development • UI/UX</p>
+                        <p class="project-description">A modern e-commerce solution with seamless checkout experience
+                        </p>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?w=600&h=400&fit=crop"
+                            alt="Project 2">
+                        <div class="project-overlay">
+                            <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3 class="project-title">FinTech Mobile App</h3>
+                        <p class="project-category">Mobile Development • Design</p>
+                        <p class="project-description">Secure banking app with intuitive user interface</p>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1557838923-2985c318be48?w=600&h=400&fit=crop"
+                            alt="Project 3">
+                        <div class="project-overlay">
+                            <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3 class="project-title">Brand Identity Redesign</h3>
+                        <p class="project-category">Branding • Design</p>
+                        <p class="project-description">Complete brand overhaul for a tech startup</p>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1553877522-43269d4ea984?w=600&h=400&fit=crop"
+                            alt="Project 4">
+                        <div class="project-overlay">
+                            <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3 class="project-title">SaaS Dashboard</h3>
+                        <p class="project-category">Web Development • Analytics</p>
+                        <p class="project-description">Data visualization platform for business intelligence</p>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&h=400&fit=crop"
+                            alt="Project 5">
+                        <div class="project-overlay">
+                            <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3 class="project-title">Marketing Campaign</h3>
+                        <p class="project-category">Digital Marketing • Video</p>
+                        <p class="project-description">Multi-channel campaign that increased ROI by 300%</p>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1558655146-d09347e92766?w=600&h=400&fit=crop"
+                            alt="Project 6">
+                        <div class="project-overlay">
+                            <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3 class="project-title">Real Estate Portal</h3>
+                        <p class="project-category">Web Development • SEO</p>
+                        <p class="project-description">Property listing platform with advanced search features</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section class="why-choose" id="why-choose">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Why <span class="gradient-text">Choose Us</span></h2>
+                <p class="section-subtitle">What sets us apart from the competition</p>
+            </div>
+            <div class="why-grid">
+                <div class="why-card">
+                    <div class="why-icon">
+                        <i class="fas fa-rocket"></i>
+                    </div>
+                    <h3 class="why-title">Fast Delivery</h3>
+                    <p class="why-description">We deliver projects on time without compromising quality</p>
+                </div>
+                <div class="why-card">
+                    <div class="why-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3 class="why-title">Quality Assurance</h3>
+                    <p class="why-description">Rigorous testing ensures flawless execution</p>
+                </div>
+                <div class="why-card">
+                    <div class="why-icon">
+                        <i class="fas fa-headset"></i>
+                    </div>
+                    <h3 class="why-title">24/7 Support</h3>
+                    <p class="why-description">Round-the-clock assistance whenever you need it</p>
+                </div>
+                <div class="why-card">
+                    <div class="why-icon">
+                        <i class="fas fa-lightbulb"></i>
+                    </div>
+                    <h3 class="why-title">Innovation First</h3>
+                    <p class="why-description">Cutting-edge solutions using latest technologies</p>
+                </div>
+                <div class="why-card">
+                    <div class="why-icon">
+                        <i class="fas fa-dollar-sign"></i>
+                    </div>
+                    <h3 class="why-title">Competitive Pricing</h3>
+                    <p class="why-description">Premium quality at affordable rates</p>
+                </div>
+                <div class="why-card">
+                    <div class="why-icon">
+                        <i class="fas fa-users-cog"></i>
+                    </div>
+                    <h3 class="why-title">Expert Team</h3>
+                    <p class="why-description">Seasoned professionals with proven track records</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Comparison Section -->
+    <section class="comparison" id="comparison">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Motion Beats <span class="gradient-text">vs Others</span></h2>
+                <p class="section-subtitle">See how we stack up against the competition</p>
+            </div>
+            <div class="comparison-table">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Features</th>
+                            <th class="highlight">Motion Beats</th>
+                            <th>Competitor A</th>
+                            <th>Competitor B</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Custom Design</td>
+                            <td class="highlight"><i class="fas fa-check-circle"></i></td>
+                            <td><i class="fas fa-check-circle"></i></td>
+                            <td><i class="fas fa-times-circle"></i></td>
+                        </tr>
+                        <tr>
+                            <td>24/7 Support</td>
+                            <td class="highlight"><i class="fas fa-check-circle"></i></td>
+                            <td><i class="fas fa-times-circle"></i></td>
+                            <td><i class="fas fa-check-circle"></i></td>
+                        </tr>
+                        <tr>
+                            <td>Fast Turnaround</td>
+                            <td class="highlight"><i class="fas fa-check-circle"></i></td>
+                            <td><i class="fas fa-times-circle"></i></td>
+                            <td><i class="fas fa-times-circle"></i></td>
+                        </tr>
+                        <tr>
+                            <td>Unlimited Revisions</td>
+                            <td class="highlight"><i class="fas fa-check-circle"></i></td>
+                            <td><i class="fas fa-times-circle"></i></td>
+                            <td><i class="fas fa-check-circle"></i></td>
+                        </tr>
+                        <tr>
+                            <td>SEO Optimization</td>
+                            <td class="highlight"><i class="fas fa-check-circle"></i></td>
+                            <td><i class="fas fa-check-circle"></i></td>
+                            <td><i class="fas fa-times-circle"></i></td>
+                        </tr>
+                        <tr>
+                            <td>Performance Guarantee</td>
+                            <td class="highlight"><i class="fas fa-check-circle"></i></td>
+                            <td><i class="fas fa-times-circle"></i></td>
+                            <td><i class="fas fa-times-circle"></i></td>
+                        </tr>
+                        <tr>
+                            <td>Free Maintenance (3 months)</td>
+                            <td class="highlight"><i class="fas fa-check-circle"></i></td>
+                            <td><i class="fas fa-times-circle"></i></td>
+                            <td><i class="fas fa-times-circle"></i></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- Software Used Section -->
+    <section class="software" id="software">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Tools We <span class="gradient-text">Master</span></h2>
+                <p class="section-subtitle">Industry-leading software and technologies</p>
+            </div>
+            <div class="software-grid">
+                <div class="software-item">
+                    <i class="fab fa-figma"></i>
+                    <p>Figma</p>
+                </div>
+                <div class="software-item">
+                    <i class="fab fa-sketch"></i>
+                    <p>Sketch</p>
+                </div>
+                <div class="software-item">
+                    <i class="fab fa-adobe"></i>
+                    <p>Adobe XD</p>
+                </div>
+                <div class="software-item">
+                    <i class="fab fa-react"></i>
+                    <p>React</p>
+                </div>
+                <div class="software-item">
+                    <i class="fab fa-node-js"></i>
+                    <p>Node.js</p>
+                </div>
+                <div class="software-item">
+                    <i class="fab fa-python"></i>
+                    <p>Python</p>
+                </div>
+                <div class="software-item">
+                    <i class="fab fa-wordpress"></i>
+                    <p>WordPress</p>
+                </div>
+                <div class="software-item">
+                    <i class="fab fa-shopify"></i>
+                    <p>Shopify</p>
+                </div>
+                <div class="software-item">
+                    <i class="fab fa-aws"></i>
+                    <p>AWS</p>
+                </div>
+                <div class="software-item">
+                    <i class="fab fa-google"></i>
+                    <p>Google Cloud</p>
+                </div>
+                <div class="software-item">
+                    <i class="fab fa-github"></i>
+                    <p>GitHub</p>
+                </div>
+                <div class="software-item">
+                    <i class="fab fa-docker"></i>
+                    <p>Docker</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="pricing" id="pricing">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Flexible <span class="gradient-text">Pricing</span></h2>
+                <p class="section-subtitle">Choose the perfect plan for your needs</p>
+            </div>
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3 class="pricing-title">Basic</h3>
+                        <div class="pricing-price">
+                            <span class="currency">$</span>
+                            <span class="amount">999</span>
+                            <span class="period">/project</span>
+                        </div>
+                    </div>
+                    <ul class="pricing-features">
+                        <li><i class="fas fa-check"></i> 5 Page Website</li>
+                        <li><i class="fas fa-check"></i> Responsive Design</li>
+                        <li><i class="fas fa-check"></i> Basic SEO</li>
+                        <li><i class="fas fa-check"></i> Contact Form</li>
+                        <li><i class="fas fa-check"></i> 1 Month Support</li>
+                        <li class="disabled"><i class="fas fa-times"></i> Custom Features</li>
+                        <li class="disabled"><i class="fas fa-times"></i> E-commerce</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-outline">Get Started</a>
+                </div>
+                <div class="pricing-card popular">
+                    <div class="popular-badge">Most Popular</div>
+                    <div class="pricing-header">
+                        <h3 class="pricing-title">Professional</h3>
+                        <div class="pricing-price">
+                            <span class="currency">$</span>
+                            <span class="amount">2,499</span>
+                            <span class="period">/project</span>
+                        </div>
+                    </div>
+                    <ul class="pricing-features">
+                        <li><i class="fas fa-check"></i> 10 Page Website</li>
+                        <li><i class="fas fa-check"></i> Responsive Design</li>
+                        <li><i class="fas fa-check"></i> Advanced SEO</li>
+                        <li><i class="fas fa-check"></i> Contact Form</li>
+                        <li><i class="fas fa-check"></i> 3 Month Support</li>
+                        <li><i class="fas fa-check"></i> Custom Features</li>
+                        <li><i class="fas fa-check"></i> CMS Integration</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-primary">Get Started</a>
+                </div>
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3 class="pricing-title">Enterprise</h3>
+                        <div class="pricing-price">
+                            <span class="currency">$</span>
+                            <span class="amount">5,999</span>
+                            <span class="period">/project</span>
+                        </div>
+                    </div>
+                    <ul class="pricing-features">
+                        <li><i class="fas fa-check"></i> Unlimited Pages</li>
+                        <li><i class="fas fa-check"></i> Responsive Design</li>
+                        <li><i class="fas fa-check"></i> Premium SEO</li>
+                        <li><i class="fas fa-check"></i> Advanced Forms</li>
+                        <li><i class="fas fa-check"></i> 6 Month Support</li>
+                        <li><i class="fas fa-check"></i> Custom Features</li>
+                        <li><i class="fas fa-check"></i> E-commerce</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-outline">Get Started</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials" id="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Client <span class="gradient-text">Testimonials</span></h2>
+                <p class="section-subtitle">What our clients say about us</p>
+            </div>
+            <div class="testimonials-slider">
+                <div class="testimonial-card active">
+                    <div class="testimonial-content">
+                        <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+                        <p class="testimonial-text">"Motion Beats transformed our online presence completely. Their
+                            attention to detail and creative approach exceeded our expectations. The team was
+                            professional, responsive, and delivered on time."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <img src="https://i.pravatar.cc/100?img=1" alt="Sarah Johnson">
+                        <div class="author-info">
+                            <h4 class="author-name">Sarah Johnson</h4>
+                            <p class="author-position">CEO, TechStart Inc.</p>
+                        </div>
+                    </div>
+                    <div class="testimonial-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+                        <p class="testimonial-text">"Working with Motion Beats was an absolute pleasure. They took our
+                            vision and turned it into reality with stunning design and flawless execution. Highly
+                            recommended!"</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <img src="https://i.pravatar.cc/100?img=12" alt="Michael Chen">
+                        <div class="author-info">
+                            <h4 class="author-name">Michael Chen</h4>
+                            <p class="author-position">Founder, DesignHub</p>
+                        </div>
+                    </div>
+                    <div class="testimonial-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+                        <p class="testimonial-text">"The best agency we've ever worked with! Their expertise in both
+                            design and development is unmatched. They delivered a product that not only looks amazing
+                            but performs exceptionally well."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <img src="https://i.pravatar.cc/100?img=5" alt="Emily Rodriguez">
+                        <div class="author-info">
+                            <h4 class="author-name">Emily Rodriguez</h4>
+                            <p class="author-position">Marketing Director, GrowthCo</p>
+                        </div>
+                    </div>
+                    <div class="testimonial-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-controls">
+                <button class="testimonial-btn prev"><i class="fas fa-chevron-left"></i></button>
+                <div class="testimonial-dots"></div>
+                <button class="testimonial-btn next"><i class="fas fa-chevron-right"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Us & Team Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2 class="section-title">About <span class="gradient-text">Motion Beats</span></h2>
+                    <p>Founded in 2018, Motion Beats has grown from a small startup to a leading digital agency serving
+                        clients worldwide. Our passion for innovation and commitment to excellence drives everything we
+                        do.</p>
+                    <p>We believe in the power of design and technology to transform businesses. Our team of talented
+                        designers, developers, and strategists work collaboratively to create digital experiences that
+                        not only look beautiful but deliver real results.</p>
+                    <div class="about-stats">
+                        <div class="about-stat">
+                            <h3>6+</h3>
+                            <p>Years Experience</p>
+                        </div>
+                        <div class="about-stat">
+                            <h3>180+</h3>
+                            <p>Happy Clients</p>
+                        </div>
+                        <div class="about-stat">
+                            <h3>250+</h3>
+                            <p>Projects Done</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=600&h=400&fit=crop"
+                        alt="Team Meeting">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section class="team" id="team">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Meet Our <span class="gradient-text">Team</span></h2>
+                <p class="section-subtitle">The talented people behind Motion Beats</p>
+            </div>
+            <div class="team-grid">
+                <div class="team-card">
+                    <div class="team-image">
+                        <img src="https://i.pravatar.cc/300?img=33" alt="Alex Morgan">
+                        <div class="team-social">
+                            <a href="#"><i class="fab fa-linkedin"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                            <a href="#"><i class="fab fa-dribbble"></i></a>
+                        </div>
+                    </div>
+                    <div class="team-info">
+                        <h3 class="team-name">Alex Morgan</h3>
+                        <p class="team-position">Creative Director</p>
+                    </div>
+                </div>
+                <div class="team-card">
+                    <div class="team-image">
+                        <img src="https://i.pravatar.cc/300?img=27" alt="Jessica Lee">
+                        <div class="team-social">
+                            <a href="#"><i class="fab fa-linkedin"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                            <a href="#"><i class="fab fa-behance"></i></a>
+                        </div>
+                    </div>
+                    <div class="team-info">
+                        <h3 class="team-name">Jessica Lee</h3>
+                        <p class="team-position">Lead Designer</p>
+                    </div>
+                </div>
+                <div class="team-card">
+                    <div class="team-image">
+                        <img src="https://i.pravatar.cc/300?img=14" alt="David Park">
+                        <div class="team-social">
+                            <a href="#"><i class="fab fa-linkedin"></i></a>
+                            <a href="#"><i class="fab fa-github"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                        </div>
+                    </div>
+                    <div class="team-info">
+                        <h3 class="team-name">David Park</h3>
+                        <p class="team-position">Senior Developer</p>
+                    </div>
+                </div>
+                <div class="team-card">
+                    <div class="team-image">
+                        <img src="https://i.pravatar.cc/300?img=20" alt="Rachel Kim">
+                        <div class="team-social">
+                            <a href="#"><i class="fab fa-linkedin"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                        </div>
+                    </div>
+                    <div class="team-info">
+                        <h3 class="team-name">Rachel Kim</h3>
+                        <p class="team-position">Marketing Strategist</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Careers Section -->
+    <section class="careers" id="careers">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Join Our <span class="gradient-text">Team</span></h2>
+                <p class="section-subtitle">Be part of something amazing</p>
+            </div>
+            <div class="careers-intro">
+                <p>We're always looking for talented individuals who are passionate about design, technology, and
+                    innovation. If you're ready to take your career to the next level, we'd love to hear from you.</p>
+            </div>
+            <div class="careers-grid">
+                <div class="career-card">
+                    <div class="career-header">
+                        <h3 class="career-title">Senior UI/UX Designer</h3>
+                        <span class="career-type">Full-time</span>
+                    </div>
+                    <p class="career-location"><i class="fas fa-map-marker-alt"></i> Remote / New York</p>
+                    <p class="career-description">We're seeking an experienced UI/UX designer to lead design projects
+                        and mentor junior designers.</p>
+                    <ul class="career-requirements">
+                        <li>5+ years of experience</li>
+                        <li>Proficiency in Figma, Adobe XD</li>
+                        <li>Strong portfolio</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-outline">Apply Now</a>
+                </div>
+                <div class="career-card">
+                    <div class="career-header">
+                        <h3 class="career-title">Full-Stack Developer</h3>
+                        <span class="career-type">Full-time</span>
+                    </div>
+                    <p class="career-location"><i class="fas fa-map-marker-alt"></i> Remote / San Francisco</p>
+                    <p class="career-description">Join our development team to build cutting-edge web applications using
+                        modern technologies.</p>
+                    <ul class="career-requirements">
+                        <li>3+ years of experience</li>
+                        <li>React, Node.js expertise</li>
+                        <li>Database knowledge</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-outline">Apply Now</a>
+                </div>
+                <div class="career-card">
+                    <div class="career-header">
+                        <h3 class="career-title">Motion Graphics Artist</h3>
+                        <span class="career-type">Contract</span>
+                    </div>
+                    <p class="career-location"><i class="fas fa-map-marker-alt"></i> Remote</p>
+                    <p class="career-description">Create stunning animations and motion graphics for client projects and
+                        marketing campaigns.</p>
+                    <ul class="career-requirements">
+                        <li>2+ years of experience</li>
+                        <li>After Effects, Cinema 4D</li>
+                        <li>Creative portfolio</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-outline">Apply Now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq" id="faq">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Frequently Asked <span class="gradient-text">Questions</span></h2>
+                <p class="section-subtitle">Everything you need to know</p>
+            </div>
+            <div class="faq-list">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>How long does a typical project take?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Project timelines vary depending on scope and complexity. A basic website typically takes 2-4
+                            weeks, while more complex projects like e-commerce platforms or custom web applications can
+                            take 8-12 weeks. We'll provide a detailed timeline during our initial consultation.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>What is your design process?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Our design process follows six key stages: Discovery, Strategy, Design, Development, Launch,
+                            and Support. We involve you at every step, ensuring the final product aligns perfectly with
+                            your vision and business goals.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Do you offer ongoing support and maintenance?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes! All our packages include post-launch support. We offer various maintenance plans to keep
+                            your website secure, updated, and performing optimally. Our support team is available 24/7
+                            to address any issues.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Can you work with our existing brand guidelines?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Absolutely! We can work within your existing brand guidelines or help you develop new ones.
+                            Our team is experienced in maintaining brand consistency across all digital touchpoints.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>What makes Motion Beats different from other agencies?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>We combine creative excellence with technical expertise, offering a full-service solution
+                            under one roof. Our commitment to innovation, transparent communication, and measurable
+                            results sets us apart. Plus, we provide unlimited revisions and 24/7 support.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Do you offer payment plans?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes, we offer flexible payment plans to accommodate different budgets. Typically, we require
+                            a 50% deposit to begin work, with the remaining balance due upon project completion. Custom
+                            payment schedules can be arranged for larger projects.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Section (placeholder for About dropdown) -->
+    <section class="blog" id="blog">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Latest <span class="gradient-text">Insights</span></h2>
+                <p class="section-subtitle">Thoughts, ideas, and industry trends</p>
+            </div>
+            <div class="blog-grid">
+                <div class="blog-card">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?w=400&h=250&fit=crop"
+                            alt="Blog Post">
+                    </div>
+                    <div class="blog-content">
+                        <span class="blog-category">Design Trends</span>
+                        <h3 class="blog-title">The Future of Web Design in 2024</h3>
+                        <p class="blog-excerpt">Exploring emerging trends and technologies shaping the future of digital
+                            experiences...</p>
+                        <a href="#" class="blog-link">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="blog-card">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=400&h=250&fit=crop"
+                            alt="Blog Post">
+                    </div>
+                    <div class="blog-content">
+                        <span class="blog-category">Development</span>
+                        <h3 class="blog-title">Building Scalable Web Applications</h3>
+                        <p class="blog-excerpt">Best practices for creating robust, performant web applications that
+                            grow with your business...</p>
+                        <a href="#" class="blog-link">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="blog-card">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?w=400&h=250&fit=crop"
+                            alt="Blog Post">
+                    </div>
+                    <div class="blog-content">
+                        <span class="blog-category">Marketing</span>
+                        <h3 class="blog-title">Digital Marketing Strategies That Work</h3>
+                        <p class="blog-excerpt">Proven tactics to increase your online visibility and drive meaningful
+                            engagement...</p>
+                        <a href="#" class="blog-link">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Get In <span class="gradient-text">Touch</span></h2>
+                <p class="section-subtitle">Let's discuss your next project</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Let's Work Together</h3>
+                    <p>Have a project in mind? We'd love to hear about it. Send us a message and we'll get back to you
+                        within 24 hours.</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h4>Email</h4>
+                                <p>hello@motionbeats.com</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <h4>Phone</h4>
+                                <p>+1 (555) 123-4567</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h4>Office</h4>
+                                <p>123 Creative Street, New York, NY 10001</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="contact-social">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-dribbble"></i></a>
+                    </div>
+                </div>
+                <form class="contact-form" id="contact-form">
+                    <div class="form-group">
+                        <input type="text" id="name" name="name" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" name="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" id="subject" name="subject" placeholder="Subject">
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" name="message" rows="6" placeholder="Your Message" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-lg">Send Message</button>
+                    <div class="form-message"></div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <img src="https://via.placeholder.com/150x50/6366f1/ffffff?text=Motion+Beats"
+                            alt="Motion Beats">
+                    </div>
+                    <p class="footer-description">Creating digital experiences that inspire, engage, and convert. Your
+                        success is our mission.</p>
+                    <div class="footer-social">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="#services">Web Development</a></li>
+                        <li><a href="#services">UI/UX Design</a></li>
+                        <li><a href="#services">Brand Identity</a></li>
+                        <li><a href="#services">Mobile Apps</a></li>
+                        <li><a href="#services">Digital Marketing</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <ul class="footer-links">
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#team">Our Team</a></li>
+                        <li><a href="#careers">Careers</a></li>
+                        <li><a href="#blog">Blog</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Resources</h4>
+                    <ul class="footer-links">
+                        <li><a href="#faq">FAQ</a></li>
+                        <li><a href="#pricing">Pricing</a></li>
+                        <li><a href="#projects">Portfolio</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Motion Beats. All rights reserved. Crafted with <i class="fas fa-heart"></i> by Motion
+                    Beats Team</p>
+            </div>
+        </div>
+        <div class="footer-image">
+            <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=1200&h=300&fit=crop"
+                alt="Footer Brand Image">
+        </div>
+    </footer>
+
+    <!-- Floating CTA Button -->
+    <div class="floating-cta">
+        <a href="#contact" class="btn">
+            <span>Start Your Project</span>
+            <i class="fas fa-rocket"></i>
+        </a>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
